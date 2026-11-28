@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>PIXEL ZONE Gaming Café — Level Up Your Gaming Experience</title><meta name="description" content="Premium PlayStation gaming café: PS5, PS4, VIP rooms, racing sim. Book your slot online."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#07060f;--card:#120f24;--b:#00c8ff;--p:#9b5cff;--k:#ff2e9a;--t:#eef0ff;--m:#9aa0c8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--t);font:16px Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:Orbitron,Impact,sans-serif;margin:0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:14px;padding:12px 16px;background:#07060fe6;backdrop-filter:blur(10px);border-bottom:1px solid #2a2450}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#07060fe6;z-index:30}
+.logo{font-size:18px;background:linear-gradient(90deg,var(--b),var(--k));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.links{display:flex;gap:14px;overflow-x:auto;flex:1;scrollbar-width:none}.links a{color:var(--m);text-decoration:none;font-size:14px;white-space:nowrap}
+.links a:hover{color:var(--b)}
+button,.btn{font:600 15px Inter;border:0;border-radius:10px;padding:11px 18px;cursor:pointer;color:#fff;background:linear-gradient(90deg,var(--b),var(--p));box-shadow:0 0 18px #00c8ff55;text-decoration:none;display:inline-block;transition:.2s}
+button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 0 28px var(--p)}
+.alt{background:transparent;border:1px solid var(--k);box-shadow:0 0 14px #ff2e9a44}.sm{padding:7px 12px;font-size:13px}.red{background:#c4264f;box-shadow:none}
+section{padding:56px 16px;max-width:1100px;margin:auto}h2{font-size:clamp(22px,5vw,32px);margin-bottom:22px;color:var(--b);text-shadow:0 0 14px #00c8ff88}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 16px;position:relative;overflow:hidden;max-width:none;background:radial-gradient(circle at 20% 20%,#9b5cff44,transparent 45%),radial-gradient(circle at 80% 70%,#00c8ff44,transparent 45%),radial-gradient(circle at 60% 10%,#ff2e9a33,transparent 40%)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:44px 44px;animation:g 6s linear infinite;mask-image:radial-gradient(circle,#000,transparent 75%)}
+@keyframes g{to{background-position:0 44px}}
+.hero>*{position:relative}.hero h1{font-size:clamp(30px,8vw,64px);line-height:1.1;text-shadow:0 0 30px var(--p)}.hero p{color:var(--m);font-size:18px;margin:16px 0 26px}
+.shapes{font-size:30px;letter-spacing:14px;margin-bottom:18px;animation:f 3s ease-in-out infinite}@keyframes f{50%{transform:translateY(-8px)}}
+.live{display:inline-block;padding:5px 12px;border:1px solid #30e090;border-radius:99px;color:#30e090;font-size:13px;margin-bottom:18px}
+.live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#30e090;margin-right:7px;animation:pl 1.2s infinite}@keyframes pl{50%{opacity:.2}}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid #2a2450;border-radius:14px;padding:18px;transition:.25s}.card:hover{border-color:var(--b);box-shadow:0 0 22px #00c8ff33;transform:translateY(-3px)}
+.price{font:800 26px Orbitron;color:var(--k)}.m{color:var(--m);font-size:14px}
+.cover{height:130px;border-radius:10px;margin-bottom:12px;display:flex;align-items:flex-end;padding:10px;font:800 15px Orbitron;color:#fff;text-shadow:0 2px 8px #000}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}.chip{padding:6px 13px;font-size:13px;background:#1b1736;box-shadow:none;border:1px solid #2a2450}.chip.on{border-color:var(--b);color:var(--b)}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #2f2960;background:#0d0a1d;color:var(--t);font:16px Inter;margin:5px 0 12px}
+label{font-size:13px;color:var(--m)}.two{display:grid;gap:14px;grid-template-columns:1fr 1fr}@media(max-width:560px){.two{grid-template-columns:1fr}}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;margin-bottom:14px}
+.slot{padding:9px 4px;text-align:center;font-size:13px;box-shadow:none;background:#1b1736;border:1px solid #2f2960}.slot.sel{background:var(--p);border-color:var(--b)}.slot:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed;transform:none}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px 6px;border-bottom:1px solid #2a2450;text-align:left}
+.wrap{overflow-x:auto}.tag{padding:2px 9px;border-radius:99px;font-size:12px;background:#2a2450}.pending{color:#ffc247}.confirmed{color:#30e090}.rejected,.cancelled{color:#ff6b8a}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#1b1736;border:1px solid var(--b);padding:12px 18px;border-radius:12px;z-index:60;display:none;max-width:90%}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:28px;text-decoration:none;z-index:40;box-shadow:0 0 22px #25d366aa}
+details{background:var(--card);border:1px solid #2a2450;border-radius:10px;padding:14px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}
+footer{text-align:center;padding:30px 16px 90px;color:var(--m);font-size:13px;border-top:1px solid #2a2450}footer a{color:var(--b)}
+.hide{display:none}
+</style></head><body>
+<nav><span class="logo">🎮 PIXEL ZONE</span><div class="links"><a href="#stations">Stations</a><a href="#games">Games</a><a href="#pricing">Pricing</a><a href="#book">Book</a><a href="#community">Community</a><a href="#contact">Contact</a><a href="#admin">Admin</a></div><button class="sm" id="acct" onclick="authOpen()">Login</button></nav>
+
+<div class="hero"><div class="shapes"><span style="color:#3b82f6">△</span><span style="color:#ff2e9a">○</span><span style="color:#ff6b6b">✕</span><span style="color:#9b5cff">□</span></div>
+<div class="live" id="live">Checking availability…</div>
+<h1>LEVEL UP YOUR GAMING EXPERIENCE</h1><p>Play More. Compete Harder. Game Together.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center"><a class="btn" href="#book">Book Your Slot</a><a class="btn alt" href="#games">Explore Games</a></div></div>
+
+<section id="stations"><h2>Gaming Stations</h2><div class="grid" id="stGrid"></div></section>
+<section id="games"><h2>Games Library</h2><input id="q" placeholder="🔍 Search games…" oninput="renderGames()"><div class="chips" id="cats"></div><div class="grid" id="gGrid"></div></section>
+<section id="pricing"><h2>Pricing</h2><div class="grid" id="prGrid"></div><p class="m">Prices per station type are shown in Gaming Stations. Package prices are in ₹.</p></section>
+
+<section id="book"><h2>Book Your Slot</h2><div class="card">
+<div class="two"><div><label>Gaming setup</label><select id="bSt" onchange="slots()"></select></div><div><label>Date</label><input type="date" id="bDt" onchange="slots()"></div></div>
+<label>Time slot (1 hour each)</label><div class="slots" id="slotBox"></div>
+<div class="two"><div><label>Players</label><select id="bPl" onchange="total()"></select></div><div><label>Name</label><input id="bNm" placeholder="Your name"></div></div>
+<label>Phone</label><input id="bPh" type="tel" inputmode="numeric" placeholder="10-digit phone number">
+<div class="price" id="bTot">₹0</div><p class="m">Login is required to confirm. Bookings start as “pending” until the café accepts.</p>
+<button onclick="confirmBook()" id="bBtn">Confirm Reservation</button></div>
+<div class="card hide" id="bConf" style="margin-top:16px;border-color:#30e090"></div></section>
+
+<section id="community"><h2>Offers, Tournaments & Reviews</h2><div class="grid">
+<div class="card"><h3>🔥 Offers</h3><p>Weekday 11am–3pm: <b>20% off</b> any 2-hour session.</p><p>Refer a friend: <b>+50 loyalty points</b>.</p><p class="m">Earn 10 points per booked hour. 100 points = 1 free hour.</p></div>
+<div class="card"><h3>🏆 Tournaments</h3><p><b>Tekken 8 Showdown</b> — Sat 7 PM</p><p><b>EA FC 26 Cup</b> — Sun 5 PM</p><p><b>Mortal Kombat 1 Night</b> — Fri 8 PM</p><button class="sm alt" onclick="toast('Tournament registration: message us on WhatsApp')">Register</button></div>
+<div class="card"><h3>⭐ Your Account</h3><div id="acBox" class="m">Login to see bookings and loyalty points.</div></div></div>
+<h3 style="margin:26px 0 12px">My Bookings</h3><div class="card wrap"><table id="myTb"></table></div>
+<h3 style="margin:26px 0 12px">Customer Reviews</h3><div class="grid" id="rvGrid"></div>
+<div class="card" style="margin-top:16px"><label>Leave a review (login required)</label><select id="rvS"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select><textarea id="rvT" rows="2" placeholder="Your experience…"></textarea><button class="sm" onclick="addRv()">Submit Review</button></div></section>
+
+<section id="contact"><h2>Contact & Location</h2><div class="grid">
+<div class="card"><p>📞 <a href="tel:9864195766" style="color:var(--b)">9864195766</a></p><p><a class="btn" style="background:#25d366" href="https://wa.me/919864195766?text=Hi!%20I%20want%20to%20book%20a%20gaming%20slot" target="_blank" rel="noopener">WhatsApp Booking</a></p>
+<p class="m" id="hrs"></p><p><a href="https://instagram.com" target="_blank" rel="noopener" style="color:var(--k)">Instagram</a> · <a href="https://facebook.com" target="_blank" rel="noopener" style="color:var(--k)">Facebook</a></p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Gaming+Cafe" target="_blank" rel="noopener" class="btn alt sm">📍 Open in Google Maps</a></p><p class="m">Address: add your café address here.</p></div>
+<div class="card"><label>Name</label><input id="cN"><label>Message</label><textarea id="cM" rows="3"></textarea><button class="sm" onclick="sendMsg()">Send via WhatsApp</button></div></div></section>
+
+<section id="faq"><h2>FAQ & About</h2>
+<details><summary>Who are we?</summary><p class="m">Pixel Zone is a premium PlayStation lounge built by gamers, for gamers — consoles, VIP rooms and a racing sim in one place.</p></details>
+<details><summary>Do I need to book?</summary><p class="m">Walk-ins are welcome when stations are free, but booking guarantees your slot.</p></details>
+<details><summary>Can I cancel?</summary><p class="m">Yes, from My Bookings, any time before your slot.</p></details>
+<details><summary>Privacy Policy & Terms</summary><p class="m">We collect only your name and phone to manage bookings. We never sell your data. Bookings can be refused or rescheduled by the café. Replace this text with your final legal copy.</p></details></section>
+
+<section id="admin"><h2>Admin Dashboard</h2><div class="card" id="adLogin"><label>Admin password</label><input id="adPw" type="password" placeholder="Demo password: admin123"><button class="sm" onclick="adIn()">Enter</button></div>
+<div class="hide" id="adBox"><div class="grid" id="adStats"></div><h3 style="margin:22px 0 10px">Reservations</h3><div class="card wrap"><table id="adTb"></table></div>
+<h3 style="margin:22px 0 10px">Prices & Stations (₹)</h3><div class="card" id="adPr"></div>
+<h3 style="margin:22px 0 10px">Games</h3><div class="card"><div class="two"><input id="gN" placeholder="Game title"><select id="gC"></select></div><button class="sm" onclick="addGame()">Add Game</button><div id="adGm" class="chips" style="margin-top:12px"></div></div>
+<h3 style="margin:22px 0 10px">Opening Hours</h3><div class="card"><div class="two"><input type="number" id="hO" min="0" max="23"><input type="number" id="hC" min="1" max="24"></div><button class="sm" onclick="saveHrs()">Save Hours</button></div>
+<h3 style="margin:22px 0 10px">Customers</h3><div class="card wrap"><table id="adCu"></table></div><p><button class="sm red" onclick="adOut()">Log out</button></p></div></section>
+
+<footer>© 2026 Pixel Zone Gaming Café · <a href="#faq">Privacy & Terms</a><br>Demo build: data is saved in this browser only. Connect Supabase/Firebase for a live multi-user backend.</footer>
+<a class="wa" href="https://wa.me/919864195766" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<div id="toast"></div>
+<div id="authM" class="hide" style="position:fixed;inset:0;background:#000b;z-index:70;display:none;place-items:center;padding:16px"><div class="card" style="width:100%;max-width:380px"><h3 id="auT">Login</h3><br><label>Phone</label><input id="aP" type="tel" inputmode="numeric"><label>Name (registration)</label><input id="aN"><label>Password (min 6)</label><input id="aW" type="password"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="sm" onclick="auth(0)">Login</button><button class="sm alt" onclick="auth(1)">Register</button><button class="sm alt" onclick="authClose()">Close</button></div></div></div>
+
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mem={};const S={get(k,d){try{const v=localStorage.getItem('pz_'+k);return v?JSON.parse(v):(k in mem?mem[k]:d)}catch(e){return k in mem?mem[k]:d}},set(k,v){mem[k]=v;try{localStorage.setItem('pz_'+k,JSON.stringify(v))}catch(e){}}};
+const defSt=[{id:'ps5',n:'PlayStation 5',p:150,f:'4K 120Hz · DualSense · 4K OLED',c:'#3b82f6,#9b5cff',q:6},{id:'ps4',n:'PlayStation 4',p:100,f:'Full HD · Huge game library',c:'#00c8ff,#3b82f6',q:6},{id:'vip',n:'VIP Gaming Room',p:350,f:'Private AC room · Up to 6 players · Snacks',c:'#ff2e9a,#9b5cff',q:2},{id:'multi',n:'Multiplayer Station',p:250,f:'Big screen · 4 controllers · Party games',c:'#9b5cff,#00c8ff',q:3},{id:'race',n:'Racing Simulator',p:300,f:'Wheel + pedals + bucket seat',c:'#ff6b6b,#ff2e9a',q:1}];
+const defPk=[{n:'30-Minute Gaming',p:80},{n:'1-Hour Gaming',p:150},{n:'2-Hour Gaming',p:270},{n:'3-Hour Gaming',p:380},{n:'VIP Room Package',p:1200},{n:'Multiplayer Package',p:800}];
+const defG=[['GTA V','Action'],['EA Sports FC 26','Sports'],['WWE 2K26','Sports'],['God of War','Adventure'],['Spider-Man 2','Adventure'],['Mortal Kombat 1','Fighting'],['Call of Duty','Shooter'],['Tekken 8','Fighting'],['Red Dead Redemption 2','Action'],['Minecraft','Family']];
+const cols=['#3b82f6,#9b5cff','#ff2e9a,#9b5cff','#00c8ff,#3b82f6','#ff6b6b,#ff2e9a','#9b5cff,#00c8ff'];
+let st=S.get('st',defSt),pk=S.get('pk',defPk),games=S.get('g',defG.map(x=>({t:x[0],c:x[1]}))),hrs=S.get('h',{o:10,c:23}),bk=S.get('bk',[]),us=S.get('us',[]),rv=S.get('rv',[{n:'Rohan',s:5,t:'PS5 setup is insane. Smooth, clean and super comfy!'},{n:'Anita',s:5,t:'Booked the VIP room for my birthday — perfect.'},{n:'Kabir',s:4,t:'Great tournaments. Staff are friendly.'}]),me=S.get('me',null),cat='All',sel=null,adm=false;
+const cats=()=>['All',...new Set(games.map(g=>g.c))];
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(t._);t._=setTimeout(()=>t.style.display='none',3200)}
+async function hash(s){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('pz'+s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return btoa(s)}}
+function authOpen(){if(me){me=null;S.set('me',null);refresh();toast('Logged out');return}$('authM').style.display='grid'}
+function authClose(){$('authM').style.display='none'}
+async function auth(reg){const p=$('aP').value.trim(),w=$('aW').value,n=$('aN').value.trim();if(!/^\d{10}$/.test(p))return toast('Enter a valid 10-digit phone');if(w.length<6)return toast('Password needs 6+ characters');const h=await hash(w);
+if(reg){if(!n)return toast('Enter your name');if(us.find(u=>u.p==p))return toast('Phone already registered');us.push({p,n,h,pts:0});S.set('us',us);me=p}else{const u=us.find(u=>u.p==p&&u.h==h);if(!u)return toast('Wrong phone or password');me=p}
+S.set('me',me);authClose();refresh();toast('Welcome!')}
+const user=()=>us.find(u=>u.p==me);
+function hours(){const a=[];for(let h=hrs.o;h<hrs.c;h++)a.push(h);return a}
+const fmt=h=>(h%12||12)+':00 '+(h<12?'AM':'PM');
+const taken=(s,d,h)=>bk.filter(b=>b.st==s&&b.d==d&&b.h==h&&b.s!='cancelled'&&b.s!='rejected').length;
+function slots(){const s=$('bSt').value,d=$('bDt').value,box=$('slotBox'),q=st.find(x=>x.id==s).q;sel=null;if(!d){box.innerHTML='<span class="m">Pick a date first</span>';return total()}
+const now=new Date(),today=now.toISOString().slice(0,10);box.innerHTML=hours().map(h=>{const past=d<today||(d==today&&h<=now.getHours());const full=taken(s,d,h)>=q;return`<button class="slot" ${past||full?'disabled':''} data-h="${h}" onclick="pick(${h})">${fmt(h)}${full?'<br><small>Full</small>':''}</button>`}).join('');total()}
+function pick(h){sel=h;document.querySelectorAll('.slot').forEach(b=>b.classList.toggle('sel',b.dataset.h==h));total()}
+function total(){const s=st.find(x=>x.id==$('bSt').value);$('bTot').textContent='₹'+(s.p*(sel==null?0:1))+(sel==null?'':'  ·  1 hour')}
+function confirmBook(){if(!me){toast('Please login or register first');return authOpen()}const s=$('bSt').value,d=$('bDt').value,n=$('bNm').value.trim(),p=$('bPh').value.trim();
+if(!d||sel==null)return toast('Choose a date and time slot');if(n.length<2)return toast('Enter your name');if(!/^\d{10}$/.test(p))return toast('Enter a valid 10-digit phone');
+const x=st.find(a=>a.id==s);if(taken(s,d,sel)>=x.q){toast('Sorry, that slot was just taken');return slots()}
+const b={id:'PZ'+Date.now().toString(36).toUpperCase(),u:me,st:s,d,h:sel,pl:+$('bPl').value,n,p,price:x.p,s:'pending'};bk.push(b);S.set('bk',bk);
+$('bConf').classList.remove('hide');$('bConf').innerHTML=`<h3>✅ Booking Received</h3><p>Ref <b>${b.id}</b> — ${esc(x.n)}, ${d} at ${fmt(sel)}, ${b.pl} player(s), ₹${b.price}. Status: pending approval.</p><a class="btn sm" style="background:#25d366" target="_blank" rel="noopener" href="https://wa.me/919864195766?text=${encodeURIComponent('Booking '+b.id+': '+x.n+' '+d+' '+fmt(sel))}">Send confirmation on WhatsApp</a>`;
+slots();refresh();toast('Reservation saved!')}
+function cancelB(id){const b=bk.find(x=>x.id==id);if(b&&b.u==me){b.s='cancelled';S.set('bk',bk);slots();refresh();toast('Booking cancelled')}}
+function renderStations(){$('stGrid').innerHTML=st.map(s=>{const[a,b]=s.c.split(',');return`<div class="card"><div class="cover" style="background:linear-gradient(135deg,${a},${b})">${esc(s.n)}</div><div class="price">₹${s.p}<small class="m">/hr</small></div><p class="m">${esc(s.f)}</p><a class="btn sm" href="#book" onclick="$('bSt').value='${s.id}';slots()">Book</a></div>`}).join('');
+$('bSt').innerHTML=st.map(s=>`<option value="${s.id}">${esc(s.n)} — ₹${s.p}/hr</option>`).join('');$('bPl').innerHTML=[1,2,3,4,5,6].map(n=>`<option>${n}</option>`).join('')}
+function renderGames(){const q=$('q').value.toLowerCase();$('cats').innerHTML=cats().map(c=>`<button class="chip ${c==cat?'on':''}" onclick="cat='${esc(c)}';renderGames()">${esc(c)}</button>`).join('');
+const l=games.filter(g=>(cat=='All'||g.c==cat)&&g.t.toLowerCase().includes(q));$('gGrid').innerHTML=l.length?l.map((g,i)=>{const[a,b]=cols[g.t.length%5].split(',');return`<div class="card"><div class="cover" style="background:linear-gradient(160deg,${a},${b})">${esc(g.t)}</div><span class="tag">${esc(g.c)}</span></div>`}).join(''):'<p class="m">No games found.</p>'}
+function renderPrices(){$('prGrid').innerHTML=pk.map(p=>`<div class="card"><h3 style="font-size:16px">${esc(p.n)}</h3><div class="price" style="margin:10px 0">₹${p.p}</div><a class="btn sm" href="#book">Book Now</a></div>`).join('')}
+function renderReviews(){$('rvGrid').innerHTML=rv.map(r=>`<div class="card"><div style="color:#ffc247">${'★'.repeat(r.s)}${'☆'.repeat(5-r.s)}</div><p>${esc(r.t)}</p><span class="m">— ${esc(r.n)}</span></div>`).join('')}
+function addRv(){if(!me){toast('Login to review');return authOpen()}const t=$('rvT').value.trim();if(t.length<5)return toast('Write a short review');rv.unshift({n:user().n,s:+$('rvS').value,t});S.set('rv',rv);$('rvT').value='';renderReviews();toast('Thanks for your review!')}
+function sendMsg(){const n=$('cN').value.trim(),m=$('cM').value.trim();if(!n||!m)return toast('Fill in name and message');window.open('https://wa.me/919864195766?text='+encodeURIComponent(n+': '+m),'_blank')}
+function renderMine(){const u=user(),mine=bk.filter(b=>b.u==me);$('acBox').innerHTML=u?`<b style="color:var(--t)">${esc(u.n)}</b><br>🎯 Loyalty points: <b style="color:var(--k)">${mine.filter(b=>b.s=='confirmed').length*10}</b>`:'Login to see bookings and loyalty points.';
+$('myTb').innerHTML=mine.length?'<tr><th>Ref</th><th>When</th><th>Status</th><th></th></tr>'+mine.map(b=>`<tr><td>${b.id}</td><td>${b.d} ${fmt(b.h)}</td><td class="${b.s}">${b.s}</td><td>${b.s=='pending'||b.s=='confirmed'?`<button class="sm red" onclick="cancelB('${b.id}')">Cancel</button>`:''}</td></tr>`).join(''):'<tr><td class="m">No bookings yet.</td></tr>'}
+function live(){const n=new Date(),h=n.getHours(),d=n.toISOString().slice(0,10),open=h>=hrs.o&&h<hrs.c;const free=st.reduce((a,s)=>a+Math.max(0,s.q-taken(s.id,d,h)),0);$('live').textContent=open?`OPEN NOW · ${free} stations free`:'Closed now · Book for later';$('hrs').textContent=`🕒 Open daily ${fmt(hrs.o)} – ${fmt(hrs.c%24)}`}
+function adIn(){if($('adPw').value!=='admin123')return toast('Wrong admin password');adm=true;$('adLogin').classList.add('hide');$('adBox').classList.remove('hide');renderAdmin()}
+function adOut(){adm=false;$('adLogin').classList.remove('hide');$('adBox').classList.add('hide');$('adPw').value=''}
+function setB(id,s){const b=bk.find(x=>x.id==id);b.s=s;S.set('bk',bk);renderAdmin();slots();refresh()}
+function renderAdmin(){if(!adm)return;const ok=bk.filter(b=>b.s=='confirmed'),td=new Date().toISOString().slice(0,10),mo=td.slice(0,7),sum=a=>a.reduce((t,b)=>t+b.price,0);
+$('adStats').innerHTML=[['Today ₹',sum(ok.filter(b=>b.d==td))],['This month ₹',sum(ok.filter(b=>b.d.startsWith(mo)))],['Pending',bk.filter(b=>b.s=='pending').length],['Customers',us.length]].map(x=>`<div class="card"><div class="m">${x[0]}</div><div class="price">${x[1]}</div></div>`).join('');
+$('adTb').innerHTML='<tr><th>Ref</th><th>Customer</th><th>Setup</th><th>When</th><th>Status</th><th></th></tr>'+(bk.length?[...bk].reverse().map(b=>`<tr><td>${b.id}</td><td>${esc(b.n)}<br><small>${esc(b.p)}</small></td><td>${esc(st.find(s=>s.id==b.st).n)}</td><td>${b.d}<br>${fmt(b.h)}</td><td class="${b.s}">${b.s}</td><td>${b.s=='pending'?`<button class="sm" onclick="setB('${b.id}','confirmed')">Accept</button> <button class="sm red" onclick="setB('${b.id}','rejected')">Reject</button>`:''}</td></tr>`).join(''):'<tr><td class="m">No reservations.</td></tr>');
+$('adPr').innerHTML=st.map((s,i)=>`<label>${esc(s.n)} /hr</label><input type="number" min="0" value="${s.p}" onchange="st[${i}].p=+this.value;S.set('st',st);renderStations();toast('Saved')">`).join('')+pk.map((p,i)=>`<label>${esc(p.n)}</label><input type="number" min="0" value="${p.p}" onchange="pk[${i}].p=+this.value;S.set('pk',pk);renderPrices();toast('Saved')">`).join('');
+$('gC').innerHTML=['Action','Adventure','Sports','Fighting','Shooter','Racing','Family'].map(c=>`<option>${c}</option>`).join('');
+$('adGm').innerHTML=games.map((g,i)=>`<button class="chip" onclick="games.splice(${i},1);S.set('g',games);renderGames();renderAdmin()">${esc(g.t)} ✕</button>`).join('');
+$('hO').value=hrs.o;$('hC').value=hrs.c;$('adCu').innerHTML='<tr><th>Name</th><th>Phone</th><th>Bookings</th></tr>'+us.map(u=>`<tr><td>${esc(u.n)}</td><td>${esc(u.p)}</td><td>${bk.filter(b=>b.u==u.p).length}</td></tr>`).join('')}
+function addGame(){const t=$('gN').value.trim();if(!t)return toast('Enter a title');games.push({t,c:$('gC').value});S.set('g',games);$('gN').value='';renderGames();renderAdmin()}
+function saveHrs(){const o=+$('hO').value,c=+$('hC').value;if(!(o>=0&&c<=24&&c>o))return toast('Invalid hours');hrs={o,c};S.set('h',hrs);slots();live();toast('Hours saved')}
+function refresh(){$('acct').textContent=me?'Logout':'Login';renderMine();renderAdmin();live()}
+const dt=$('bDt');dt.min=dt.value=new Date().toISOString().slice(0,10);
+renderStations();renderGames();renderPrices();renderReviews();slots();refresh();setInterval(live,60000);
+</script></body></html>
